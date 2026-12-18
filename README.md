@@ -18,4 +18,10 @@ The project uses a 320x180 internal viewport with nearest-neighbor rendering and
 - Cafe furnishings and interactable stations are drawn at pixel scale. Walk near a marked object and press an interaction control to show its description.
 - Touch controls provide a virtual joystick, A/B action buttons, and pause/resume/menu controls.
 
-Customer service, recipes, inventory, economy, progression, audio, save data, and Android export configuration are planned for later milestones and are not represented as working features in this prototype.
+Customer service, recipes, inventory, economy, progression, audio, and save data are planned for later milestones and are not represented as working features in this prototype.
+
+## Build an Android APK
+
+The **Android APK** GitHub Actions workflow exports the project on pull requests and pushes to `main`. To build on demand, open **Actions → Android APK → Run workflow**. Download the `little-cafe-stories-android-apk` artifact from the completed run; it contains `LittleCafeStories-debug.apk`.
+
+The APK is debug-signed for sideloading and targets 64-bit ARM Android devices. It is suitable for testing, not a Play Store release; publishing requires a private release keystore and signing configuration.
